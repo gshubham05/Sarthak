@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Metal+Mania&display=swap" rel="stylesheet">
+    <style>
+        *{padding: 0;margin: 0;box-sizing: border-box; }
+        header{
+            height: 100vh;
+            background-image: url(bg.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: bottom;
+            color: white;
+        }
+
+        nav{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 20px;
+        }
+        a{
+            text-decoration: none;
+            padding: 10px;
+            color: white;
+            font-weight: 700;
+            font-size: 1em;
+        }
+
+        section{
+            height: 90.5%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 29px;
+        }
+        section h1{
+                font-size: 4em;
+                 font-family: "Metal Mania", system-ui;
+        }
+        .form{
+            background-color: rgba(0, 0, 0, 0.53);
+            padding: 20px;
+            border-radius: 10px;
+        }
+        
+        form{
+            display: flex;
+            border-radius: 10px;
+            background-color: white;
+            color: black;
+            gap: 10px;
+            padding: 20px;
+        }
+
+        form button{
+            border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    background-color: darkgreen;
+    color: white;
+        }
+
+        .inputDetails{
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .inputDetails input{
+            border: none;
+            outline: none;
+        }
+        section.page2{
+            height: 100vh;
+            background-color: violet;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>TourTravels</h1>
+            <div class="links">
+                <a href="">Home</a>
+                <a href="">About</a>
+                <a href="">Packages</a>
+                <a href="">Contact</a>
+                <a href="">Login</a>
+
+            </div>
+        </nav>
+
+        <section>
+            <h1>Travels with Us!</h1>
+            <div class="form">
+                <form action="">
+                    <div class="inputDetails">
+                        <label for="">Name : </label>
+                        <input type="text" placeholder="eg.Sarthak">
+                    </div>
+                     <div class="inputDetails">
+                            <label for="">Check In : </label>
+                            <input type="text" placeholder="eg.10.00 AM">
+                    </div>
+                     <div class="inputDetails">
+                            <label for="">Check Out: </label>
+                            <input type="text" placeholder="eg.12.00 PM">
+                    </div>
+                     <div class="inputDetails">
+                            <label for="">How many are you ?  : </label>
+                            <input type="text" placeholder="eg.3+">
+                    </div>
+                    <button>Check Availability</button>
+                </form>
+            </div>
+        </section>
+    </header>
+    <section class="page2"></section>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"rel="stylesheet"/>
+    <style>
+        *{padding: 0;margin: 0;}
+        .flex{
+            display: flex;
+        }
+        nav{
+            /* justify-content:  -x axis; */
+            justify-content: space-between; 
+            /* align items -> height */
+            align-items: center;
+            /* background-color: rebeccapurple; */
+            padding: 10px 20px;
+            
+        }
+        p{
+            padding: 10px;
+        }
+
+        .Icon{
+            display: none;
+        }
+
+        @media (max-width:400px) {
+            body{
+                background-color: violet;
+            }
+
+            .links{
+                display: none;
+            }
+
+
+            .Icon{
+                display: block;
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <nav class="flex">
+        <h1>Sarthak</h1>
+        <div class="links flex">
+            <p>Home</p>
+            <p>About</p>
+            <p>Products</p>
+            <p>Contact</p>
+            <p>Login</p>
+        </div>
+        <div class="Icon">
+            <span><i class="ri-menu-line"></i></span>
+        </div>
+    </nav>
+</body>
+</html>
